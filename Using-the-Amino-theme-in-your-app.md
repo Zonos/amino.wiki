@@ -2,7 +2,7 @@ Amino's theme is defined in CSS at the base level, but that doesn't provide much
 
 ## Usage example
 
-```
+```tsx
 import { AminoTheme } from '@amino-ui/core'
 
 ...
